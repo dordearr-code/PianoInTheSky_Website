@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piano in the Sky — Official Merch | The Team</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-text">Piano in the Sky</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a href="#cart" class="nav-cart" id="navCartBtn">
+            🛒 <span class="cart-count" id="cartCount">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">The Team Presents</p>
+      <h1 class="hero-title">Piano in the Sky</h1>
+      <p class="hero-tagline">Official Merchandise Collection</p>
+      <a href="#shop" class="btn btn-primary">Shop Now</a>
+    </div>
+    <div class="hero-particles" id="heroParticles"></div>
+  </section>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <div class="about-image-placeholder">
+            <img src="MERCH/18.png" alt="Piano in the Sky Music Video" class="placeholder-img" />
+          </div>
+        </div>
+        <div class="about-text">
+          <h2 class="section-title">About the Music Video</h2>
+          <p>
+            <strong>Piano in the Sky</strong> is an A-Level cover music video coursework by
+            <strong>Dear, Wanjan, Jessica </strong> a soft, indie-inspired piece that blends emotional storytelling with dreamy visuals of open skies, gentle light, and quiet, reflective moments.
+          </p>
+          <p>
+            Now you can carry a piece of that magic with you. Our exclusive
+            merchandise collection captures the spirit of the video — designed
+            for dreamers, music lovers, and anyone who's ever looked up at the
+            sky and felt something bigger.
+          </p>
+          <a href="#shop" class="btn btn-secondary">Explore the Collection</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SHOP SECTION ============ -->
+  <section class="shop" id="shop">
+    <div class="container">
+      <h2 class="section-title centered">Official Merch</h2>
+      <p class="section-subtitle">
+        Limited edition pieces inspired by the Piano in the Sky universe
+      </p>
+
+      <!-- Filter Buttons -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="apparel">Apparel</button>
+        <button class="filter-btn" data-filter="accessories">Accessories</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="product-grid" id="productGrid">
+        <!-- Products are injected by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED / HIGHLIGHT ============ -->
+  <section class="featured" id="featured">
+    <div class="container">
+      <div class="featured-grid">
+        <div class="featured-text">
+          <span class="featured-badge">Limited Edition</span>
+          <h2 class="section-title">Signature Cloud Hoodie</h2>
+          <p>
+            Our most coveted piece — a premium heavyweight hoodie featuring the
+            iconic piano-in-the-clouds artwork from the music video. Embroidered
+            logo on the chest, screen-printed back graphic, and ultra-soft
+            fleece interior.
+          </p>
+          <div class="featured-price">$89.99</div>
+          <button class="btn btn-primary" id="featuredAddBtn" data-id="1">
+            Add to Cart
+          </button>
+        </div>
+        <div class="featured-image">
+          <div class="featured-image-placeholder featured-slideshow">
+            <img src="MERCH/8.png" alt="Signature Cloud Hoodie" class="placeholder-img slide active" />
+            <img src="MERCH/9.png" alt="Signature Cloud Hoodie" class="placeholder-img slide" />
+            <img src="MERCH/10.png" alt="Signature Cloud Hoodie" class="placeholder-img slide" />
+            <img src="MERCH/12.png" alt="Signature Cloud Hoodie" class="placeholder-img slide" />
+            <img src="MERCH/13.png" alt="Signature Cloud Hoodie" class="placeholder-img slide" />
+            <img src="MERCH/11.png" alt="Signature Cloud Hoodie" class="placeholder-img slide" />
+            <img src="MERCH/15.png" alt="Signature Cloud Hoodie" class="placeholder-img slide" />
+            <img src="MERCH/16.png" alt="Signature Cloud Hoodie" class="placeholder-img slide" />
+            <img src="MERCH/17.png" alt="Signature Cloud Hoodie" class="placeholder-img slide" />
+            <video src="MERCH/14.MOV" alt="Signature Cloud Hoodie" class="placeholder-img slide" autoplay muted loop></video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-content">
+        <h2>Stay in the Loop</h2>
+        <p>
+          Be the first to know about new drops, restocks, and exclusive offers.
+        </p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input
+            type="email"
+            placeholder="Enter your email"
+            required
+            class="newsletter-input"
+          />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="newsletter-note" id="newsletterNote"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title centered">Get in Touch</h2>
+      <p class="section-subtitle">
+        Questions about orders, collaborations, or just want to say hi?
+      </p>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="contactName">Name</label>
+            <input type="text" id="contactName" required />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email</label>
+            <input type="email" id="contactEmail" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="contactSubject">Subject</label>
+          <input type="text" id="contactSubject" required />
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-note" id="contactNote"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ CART SIDEBAR ============ -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cartClose">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <!-- Cart items injected by JS -->
+    </div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="btn btn-primary btn-full" id="checkoutBtn">
+        Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3> Piano in the Sky</h3>
+          <p>Official merchandise by Dear, Wanjan, Jessica.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Shipping &amp; Returns</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Follow The Team</h4>
+          <div class="social-icons">
+            <a href="https://www.instagram.com/j3ssica_pianointhemedia?igsh=djhhanEzeHk2MWo3" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-link">IG</a>
+            <a href="https://youtu.be/qqCtlZBq_6Q?si=YSn9whRx2dSQdBT3" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-link">YT</a>
+            <a href="mailto:pianointhesky.project@gmail.com" aria-label="Email" class="social-link">✉</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 A-Level Coursework — Piano in the Sky. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ BACK TO TOP ============ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
